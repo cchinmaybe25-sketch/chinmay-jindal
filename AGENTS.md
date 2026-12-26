@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Portfolio copy and links live in `src/lib/site-content.ts`; section components in `src/components/site/` stay presentational. Why: content changes (new projects, CV link) must not need layout edits.
+- Unavailable links (CV, project repos) are `null` in site-content and render as disabled controls. Why: never ship a fake or broken link.
