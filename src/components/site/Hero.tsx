@@ -107,7 +107,7 @@ export function Hero() {
               {...rise(0.25)}
               className="mt-4 block text-[clamp(2rem,6.2vw,4.5rem)] leading-[1.05] sm:mt-2 sm:ml-[14%]"
             >
-              I'm <span className="text-gradient">Chinmay Jindal</span>
+              I'm <span className="text-gradient">Chinmay </span>
             </motion.span>
           </h1>
 
