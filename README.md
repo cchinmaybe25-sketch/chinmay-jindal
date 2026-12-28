@@ -3,7 +3,7 @@
 
 # <i>Chinmay Jindal</i>
 
-### Data Analyst | AI/ML Enthusiast | Full-Stack Developer
+### Data Analyst | AI/ML Enthusiast 
 
 <i>Driven by Data. Inspired by AI. Focused on Innovation.</i>
 
@@ -49,7 +49,7 @@ Actively involved in student societies, fests, and event-organising teams, contr
 **B.Tech — Computer Engineering**
 
 - Current Year: 2nd Year
-- CGPA: 8.67
+- CGPA: 8.47
 - Expected Graduation: 2029
 
 ### LK International School, Bawana
@@ -111,8 +111,7 @@ Currently building technical knowledge and practical experience through academic
 
 <p>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white"/>
 </p>
 
 ### Tools & Technologies
