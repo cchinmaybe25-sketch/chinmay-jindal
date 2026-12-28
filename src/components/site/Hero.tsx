@@ -14,7 +14,7 @@ const rise = (delay: number) => ({
 
 const stats = [
   { value: "25+", label: "MUN conferences" },
-  { value: "8.67", label: "Current CGPA" },
+  { value: "8.47", label: "Current CGPA" },
   { value: "10+", label: "College societies & event teams" },
 ];
 

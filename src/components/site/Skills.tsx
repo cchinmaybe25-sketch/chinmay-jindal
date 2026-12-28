@@ -10,7 +10,6 @@ import {
   Mic,
   Puzzle,
   Sheet,
-  Sigma,
   Sparkles,
   Users,
 } from "lucide-react";
@@ -21,10 +20,7 @@ import {
   SiCss,
   SiGit,
   SiHtml5,
-  SiNodedotjs,
-  SiNumpy,
   SiPython,
-  SiReact,
 } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
 import { Reveal } from "./Reveal";
@@ -46,7 +42,6 @@ const categories: { title: string; skills: Skill[] }[] = [
   {
     title: "Data Analytics & Data Science",
     skills: [
-      { name: "NumPy", icon: SiNumpy },
       { name: "MS Excel", icon: Sheet },
       { name: "Data Science", icon: LineChart },
       { name: "Data Analysis", icon: BarChart3 },
@@ -63,9 +58,7 @@ const categories: { title: string; skills: Skill[] }[] = [
     title: "Web Development",
     skills: [
       { name: "HTML5", icon: SiHtml5 },
-      { name: "CSS3", icon: SiCss },
-      { name: "React.js", icon: SiReact },
-      { name: "Node.js", icon: SiNodedotjs },
+      { name: "CSS", icon: SiCss },
       { name: "Full-Stack Development", icon: Layers },
     ],
   },
@@ -73,7 +66,6 @@ const categories: { title: string; skills: Skill[] }[] = [
     title: "Tools & Technologies",
     skills: [
       { name: "Git & GitHub", icon: SiGit },
-      { name: "MATLAB", icon: Sigma },
       { name: "Visual Studio Code", icon: VscVscode },
     ],
   },
@@ -89,7 +81,7 @@ const categories: { title: string; skills: Skill[] }[] = [
   },
 ];
 
-const categoryIcons: Icon[] = [SiCplusplus, BarChart3, Bot, SiReact, SiGit, Users];
+const categoryIcons: Icon[] = [SiCplusplus, BarChart3, Bot, SiHtml5, SiGit, Users];
 
 export function Skills() {
   return (

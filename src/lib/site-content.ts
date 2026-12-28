@@ -2,7 +2,7 @@
 
 export const profile = {
   name: "Chinmay Jindal",
-  title: "Data Analyst | AI & Machine Learning Enthusiast | Full-Stack Developer",
+  title: "Data Analyst | AI & Machine Learning Enthusiast",
   tagline: "Transforming Data into Insights. Building Intelligent Solutions.",
   statement: "Driven by Data. Inspired by AI. Focused on Innovation.",
   intro:
@@ -28,7 +28,7 @@ export const navItems = [
 ] as const;
 
 export const aboutParagraphs = [
-  "I am an aspiring Data Analyst, AI/ML enthusiast, and Full-Stack Developer passionate about technology, innovation, and problem-solving.",
+  "I am an aspiring Data Analyst and AI/ML enthusiast passionate about technology, innovation, and problem-solving.",
   "I love exploring new technologies, learning new skills, and turning creative ideas into practical solutions.",
   "Beyond technology, I am passionate about Cricket, Kabaddi, and Model United Nations (MUN), with experience in 25+ MUN conferences, continuously developing my leadership, communication, and debating skills.",
   "My career ambition is to build innovative, technology-driven solutions by combining Data Analytics, Artificial Intelligence, and Full-Stack Development.",
@@ -41,7 +41,7 @@ export const education = [
     programme: "B.Tech in Computer Engineering",
     period: "Expected 2029",
     details: ["Current Year: 2nd Year", "Expected Graduation: 2029"],
-    stat: { value: "8.67", label: "Current CGPA" },
+    stat: { value: "8.47", label: "Current CGPA" },
   },
   {
     institution: "LK International School, Bawana",
@@ -60,7 +60,7 @@ export const education = [
 ];
 
 export const experience = {
-  position: "Aspiring Data Analyst | AI/ML Enthusiast | Full-Stack Developer",
+  position: "Aspiring Data Analyst | AI/ML Enthusiast",
   organization: "Independent Learning & Academic Projects",
   duration: "Ongoing",
   description:
@@ -112,7 +112,7 @@ export const projects = [
       "GCD",
       "Binomial Coefficient",
     ],
-    tech: ["C++", "HTML5", "CSS3"],
+    tech: ["C++", "HTML5", "CSS"],
     focus: "Algorithm Development, Mathematical Computation, and Problem-Solving.",
     // Set to the repository URL once it is public; until then the button shows "Coming Soon".
     githubUrl: null as string | null,

@@ -12,9 +12,9 @@ import { Navbar } from "@/components/site/Navbar";
 import { Projects } from "@/components/site/Projects";
 import { Skills } from "@/components/site/Skills";
 
-const TITLE = "Chinmay Jindal — Data Analyst, AI & ML Enthusiast, Full-Stack Developer";
+const TITLE = "Chinmay Jindal — Data Analyst, AI & ML Enthusiast";
 const DESCRIPTION =
-  "Chinmay Jindal's portfolio: data analytics, AI and machine learning, and full-stack development. Transforming data into insights and building intelligent solutions.";
+  "Chinmay Jindal's portfolio: data analytics, AI and machine learning. Transforming data into insights and building intelligent solutions.";
 
 // No og:image here, so hosting can supply the project's social preview.
 export const Route = createFileRoute("/")({
